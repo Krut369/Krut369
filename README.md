@@ -8,6 +8,7 @@ Software engineer who builds full-stack web and mobile apps: **Vue / React** fro
 
 | Project | What it is | Stack |
 |---|---|---|
+| [stockflow](https://github.com/Krut369/stockflow) | Inventory management app: JWT roles, stock movements with an audit trail, low-stock alerts, dashboard. Tested, Dockerised, CI | Spring Boot, Vue 3, PostgreSQL |
 | [order-matching-engine](https://github.com/Krut369/order-matching-engine) | Low-latency order matching engine with lock-free queues, a memory pool and benchmarks | C++17, CMake |
 | [event_management_api](https://github.com/Krut369/event_management_api) | REST API for events, RSVPs and reviews with JWT auth | Django REST Framework |
 | [CV-IntelliCheck](https://github.com/Krut369/CV-IntelliCheck) | Résumé analysis web app (live demo in the repo) | JavaScript |
