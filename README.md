@@ -35,3 +35,4 @@ Software engineer who builds full-stack web and mobile apps: **Vue / React** fro
 [LinkedIn](https://linkedin.com/in/krutarth21) · [Stack Overflow](https://stackoverflow.com/users/20620479) · [Email](mailto:krutarthsolanki9@gmail.com)
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Krut369&show_icons=true&hide_border=true&count_private=true)
+
