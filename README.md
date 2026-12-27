@@ -16,6 +16,12 @@ Software engineer who builds full-stack web and mobile apps: **Vue / React** fro
 | [mini_ci_cd](https://github.com/Krut369/mini_ci_cd) | CI/CD pipeline demo with tests, Docker and Prometheus monitoring | Node.js, GitHub Actions, Docker |
 | [algorithm_visualizer](https://github.com/Krut369/algorithm_visualizer) | Interactive sorting and pathfinding visualiser (live demo) | TypeScript |
 
+## 🌍 Open source contributions
+
+| Project | Contribution | Status |
+|---|---|---|
+| [QuietFrame](https://github.com/DresdenGman/QuietFrame) | [Keep "Until I resume" paused during a timed pause](https://github.com/DresdenGman/QuietFrame/pull/99): fixed a privacy control that asked to resume capture instead of pausing, with a Playwright test using a fake clock | ✅ Merged |
+
 ## 🛠️ Tech I use most
 
 **Languages:** TypeScript · JavaScript · Java · Python · Dart · C++
