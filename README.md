@@ -21,6 +21,7 @@ Software engineer who builds full-stack web and mobile apps: **Vue / React** fro
 | Project | Contribution | Status |
 |---|---|---|
 | [QuietFrame](https://github.com/DresdenGman/QuietFrame) | [Keep "Until I resume" paused during a timed pause](https://github.com/DresdenGman/QuietFrame/pull/99): fixed a privacy control that asked to resume capture instead of pausing, with a Playwright test using a fake clock | ✅ Merged |
+| [Atrium](https://github.com/robstoll/atrium) | [Migrate SingleAssertionGroupTypeFormatterSpec and all subclasses to kotlin-test](https://github.com/robstoll/atrium/pull/2356): moved a shared Kotlin test spec and its 4 users from Spek to kotlin-test, keeping file history and all checks | ✅ Merged |
 
 ## 🛠️ Tech I use most
 
